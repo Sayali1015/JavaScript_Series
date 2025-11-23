@@ -16,6 +16,15 @@ function asyncFunc2() {
     });
 }
 
+function asyncFunc3() {
+    return new Promise((resolve, reject) => {
+        setTimeout (() => {
+            console.log("Sanjay");
+            resolve("Middle found Successfully");
+        }, 4000);
+    });
+}
+
 //PROMISE CHAINING 
 console.log("Fetching Name.....")
 asyncFunc().then((res) =>{
@@ -26,8 +35,16 @@ asyncFunc().then((res) =>{
     }, 1000);
         asyncFunc2().then((res) =>{
         // console.log(res);
+
+    setTimeout(() =>{
+            console.log("Fetching MiddleName.....")
+        },1000);
+        asyncFunc3().then((res) =>{
+
+        });
 });
 });
+
 
 
 
