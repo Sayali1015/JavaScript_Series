@@ -16,6 +16,7 @@ function asyncFunc2() {
     });
 }
 
+//PROMISE CHAINING 
 console.log("Fetching Name.....")
 asyncFunc().then((res) =>{
     // console.log(res);
@@ -27,6 +28,7 @@ asyncFunc().then((res) =>{
         // console.log(res);
 });
 });
+
 
 
 
