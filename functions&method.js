@@ -1,0 +1,100 @@
+function myFunction() {
+    console.log("Welcome , Sayali this side.....! ");
+    console.log("We are learning JavaScript :)");
+}
+
+myFunction();
+myFunction();
+myFunction();
+myFunction();
+
+//-----------------------------------------------------------------------------------------------
+
+function func(msg , n){
+    //parameter --> input 
+    console.log(msg, n);
+}
+func("Hello i am displayed with the help of argument", 1000);
+
+//----------------------------------------------------------------------------------------------
+
+// FUNCTION --> 2 NUMBERS, SUM
+function sum(a , b){
+    console.log (`Sum of ${a} and ${b}:` , a+b)
+   
+}
+// sum(10 , 15);
+//in console write code : sum(num1 , num2)-----> for output
+
+//---------------------------------------------------------------------------------------------
+
+//Functions using return keyword
+function sum(x , y){
+    //here x and y variables will act as local variables of this function or in scope or in the function block 
+
+    res = x + y;
+    console.log("before return");
+    return res;
+    console.log("after return");// unreachable code 
+}
+
+let val = sum(3,4);
+console.log(val);
+
+//ARROW FUNCTION
+//Sum function
+//====SIMPLE FUNCTION EXAMPLE========
+function sum(e, f)  {
+    return e + f;
+}
+
+//======ARROW FUNCTION EXAMPLE=======
+let arrowSum= (num1, num2) => {
+    console.log(num1 +num2)
+};
+
+
+//Multiplication Function
+//====SIMPLE FUNCTION EXAMPLE========
+function mult(i , j)  {
+    return i * j;
+}
+
+//======ARROW FUNCTION EXAMPLE=======
+let arrowMult = (val1, val2) =>{
+    console.log(`Multiplication of ${val1} and ${val2} is :` ,val1 * val2);
+};
+
+let printHello = () =>{
+    console.log("printed Hello");
+};
+
+//CREATE A FUNCTION USING THE "FUNCTION" KEYWORD THAT TAKES A STRING AS AN ARGUMENT AND RETURNS THE NUMBER OF VOWELS IN THE STRING
+
+function countVowels(str) {
+    let count = 0;
+    for (const char of str){
+        if (char === "a" || char === "e" || char ==="i" || char === "o" || char === "u"){
+            count++;
+        } 
+    }
+    console.log(`Vowels count in the string ${str} is :`,count);
+}
+
+countVowels("HelloJello");
+
+//CREATE AN ARROW FUNCTION TO PERFORM THE SAME TASK
+
+const countVow = (str) =>{
+    let count = 0;
+    for (const char of str){
+        if (char === "a" || char === "e" || char ==="i" || char === "o" || char === "u"){
+            count++;
+        } 
+    }
+    console.log(`Vowels count in the string ${str} is :`,count);
+}
+
+countVowels("xyz");
+
+//======FOREACH loop in arrays========
