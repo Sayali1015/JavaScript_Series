@@ -130,4 +130,13 @@ arr3.forEach(( num ,res)=>{
     console.log(`The square of the ${num} is:` , res);
 }) ;
 
+//====================================MAP METHOD===========================================
+let num =[100,356,890];
+   let newArr = num.map((val)=>{
+        return val * 2;
+        // console.log(vals);
+    });
+    console.log(newArr);
+
+
 
