@@ -97,4 +97,37 @@ const countVow = (str) =>{
 
 countVowels("xyz");
 
+
 //======FOREACH loop in arrays========
+let arr =[10,20,30,40];
+
+arr.forEach(function printVal(val){ //value at each index
+  console.log(val);
+});
+
+//=====using arrow function====
+let arr1 = [1,2,3,4,5,6,7,8,9,0];
+
+arr1.forEach((val1) => {
+    console.log(val1);
+});
+
+let arr2 = ["pune", "mumbai", "goa", "kokan"];
+arr2.forEach((city , idx , arr) =>{
+    // console.log(city);
+    // console.log(city.toUpperCase());
+    // console.log(city.toUpperCase(), idx);
+    console.log(city.toUpperCase(), idx , arr);
+
+});
+//forEach method is only use for arrays it will not be used for strings 
+
+//===================Practice Question========================================================
+//for a given array of numbers, print the square of each value using the forEach loop.
+let arr3 =[1,2,3,4,5,66];
+arr3.forEach(( num ,res)=>{
+    res = num * num 
+    console.log(`The square of the ${num} is:` , res);
+}) ;
+
+
