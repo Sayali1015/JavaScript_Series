@@ -157,6 +157,44 @@ let sumArr = arr5.reduce((result , number)=>{
 })
 console.log (sumArr);
 
+/====================RRACTICE QUESTION==============================
+//We are given array of marks of students. Filter out of the marks of students that scored 90+
+
+let marks =[89, 67, 50, 98,70,97,90,99,68];
+
+let toppers =marks.filter((value1)=>{
+    return value1 > 90;
+});
+
+console.log(toppers);
+
+//Take a number n as input from user. Create an array of numbers from 1 to 10.
+//1) Use the reduce method to calculate sum of all numbers in the array.
+//2) Use the reduce method to calculate product of all numbers in the array.
+
+let n = prompt("Enter a number: ");
+let arr6 = [];
+
+for (let i = 1; i <= n; i++) {
+    arr6[i - 1] = i; 
+}
+
+console.log(arr6);
+
+let sum10 = arr6.reduce((res, curr)=>{
+        return res + curr;
+})
+console.log("sum = ", sum10);
+
+let sum11 = arr6.reduce((res, curr)=>{
+        return res * curr;
+})
+console.log("Factorial = ", sum11);
+
+ 
+
+
+
 
 
 
