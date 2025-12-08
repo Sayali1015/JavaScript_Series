@@ -138,5 +138,17 @@ let num =[100,356,890];
     });
     console.log(newArr);
 
+//========FILTER METHOD================
+let arr4 =[2,4,6,3,5];
+
+let evenArr = arr4.filter((value)=>{
+    // return value % 2 === 0;
+    return value > 3;
+    
+});
+
+console.log(`The values from ${arr4} which are greater the 3 are:`, evenArr);
+
+
 
 
