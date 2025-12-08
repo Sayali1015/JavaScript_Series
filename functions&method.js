@@ -149,6 +149,15 @@ let evenArr = arr4.filter((value)=>{
 
 console.log(`The values from ${arr4} which are greater the 3 are:`, evenArr);
 
+//================REDUCE METHODE=================================================
+let arr5 = [20,30,70,50];
+
+let sumArr = arr5.reduce((result , number)=>{
+    return result + number;
+})
+console.log (sumArr);
+
+
 
 
 
