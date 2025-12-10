@@ -128,3 +128,38 @@ class Engineer1 extends Person1{
  let engObj = new Engineer1("chemical engineer");
  let engObj1 = new Engineer1("sayali");
 
+//==========PRATICE QUESTIONS===============================================
+ // you are creating a website for your college. Create a class user with 2 properties, name and email. It also has a method called veiwData() that allows user to view website data.
+ // Create a new class called admin which inherits from User. Add a new method called edit Data to Admin that allows it ti edit website data.
+
+ let DATA = "secret information";
+ class User{
+    constructor(name , email){
+        this.name = name;
+        this.email = email;
+
+    }
+   viewData(){
+    console.log("Data = ", DATA);
+   }
+ }
+
+ class Admin extends User{
+    constructor(name , email){
+        super(name , email);
+    }
+    editData(){
+        DATA = "some new value";
+    }
+ }
+
+
+ let student1 = new User("Sayali", "sayalirajwade077@gmail.com");
+ let student2 = new User("Durvesh" , "durveshshinde2003@gmail.com");
+ let student3 = new User("Kunal", "kunalrajwade9@gmail.com");
+ let student4 = new User("Prathmesh", "prathmesh123@gmail.com");
+
+let teacher1 = new User("Dean", "dean@email.com");
+let admin1 = new Admin("admin","admin@gamil.com");
+
+
